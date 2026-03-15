@@ -1,0 +1,4 @@
+defaults:
+  - _base
+  - override motion_loader: g1
+  - _self_

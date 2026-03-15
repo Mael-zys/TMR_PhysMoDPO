@@ -1,0 +1,10 @@
+defaults:
+  - _base
+  - _self_
+
+# Directory containing H1 motion files.
+base_dir: datasets/motions/h1_feats
+
+fps: 30.0
+
+nfeats: 69

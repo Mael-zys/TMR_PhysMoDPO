@@ -1,0 +1,10 @@
+defaults:
+  - _base
+  - _self_
+
+# Directory containing H1 Guo-style motion features.
+base_dir: datasets/motions/h1_feats_guofeats
+
+fps: 30.0
+
+nfeats: 141

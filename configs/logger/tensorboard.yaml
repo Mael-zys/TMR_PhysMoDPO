@@ -1,0 +1,2 @@
+target: pytorch_lightning.loggers.TensorBoardLogger
+name: logs
